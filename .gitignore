@@ -6,3 +6,12 @@ local.properties
 buildKey.jks
 *.jks
 *.keystore
+
+.gradle/
+**/build/
+local.properties
+.idea/
+*.iml
+buildKey.jks
+*.jks
+*.keystore
