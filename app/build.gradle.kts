@@ -61,7 +61,6 @@ android {
         debug {
             isMinifyEnabled = false
             isDebuggable = true
-            signingConfig = signingConfigs.getByName("shared")
         }
         release {
             // Release "rapido": NO depurable (el build debug corre con el JIT/AOT de ART limitado y con las
